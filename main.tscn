@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cg6hv6tkc1ghs"]
+
+[ext_resource type="Script" uid="uid://bvhr48xkyxi7y" path="res://scripts/main.gd" id="1"]
+
+[node name="AFTERSHIFT" type="Node2D" unique_id=2044668558]
+script = ExtResource("1")
